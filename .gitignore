@@ -1,0 +1,17 @@
+# Downloaded source PDFs
+*.pdf
+*.PDF
+
+# macOS metadata
+.DS_Store
+
+# Editor and local workspace files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
