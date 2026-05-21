@@ -15,3 +15,5 @@
 tmp/
 temp/
 *.tmp
+
+.env
